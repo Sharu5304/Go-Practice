@@ -1,8 +1,8 @@
-package main
+package disp
 
 import "fmt"
 
-func main() {
+func main {
 	marks := [5]int{80, 75, 90, 85, 70}
 
 	fmt.Println("First Mark:", marks[0])
