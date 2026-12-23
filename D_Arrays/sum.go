@@ -7,8 +7,8 @@ func main() {
 
 	sum := 0
 
-	for _, value := range numbers {
-		sum += value
+	for i := 0; i < len(numbers); i++ {
+		sum += numbers[i]
 	}
 
 	fmt.Println("Sum:", sum)
